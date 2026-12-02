@@ -1,0 +1,37 @@
+.banner-slider {
+  overflow: hidden;
+  width: 100%;
+}
+
+.banner-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-banner 15s linear infinite;
+}
+
+.banner-group {
+  display: flex;
+}
+
+.slide {
+  flex: 0 0 auto;
+  padding: 1rem 2rem;
+  margin-right: 1rem;
+  white-space: nowrap;
+}
+
+
+@keyframes scroll-banner {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-30%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-track {
+    animation: none;
+  }
+}
