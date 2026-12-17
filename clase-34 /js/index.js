@@ -59,6 +59,8 @@ uploadButton.addEventListener('click', (e) => {
   e.preventDefault()
   if (imageInput.value != '') {
     gallery.push(imageInput.value);
+   
+
     createGallery()
 
   } else {

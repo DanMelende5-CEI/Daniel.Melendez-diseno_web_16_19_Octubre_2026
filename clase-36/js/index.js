@@ -54,7 +54,7 @@ fetch("https://hp-api.onrender.com/api/characters")
       newCharacter.classList.add('charecters-grid__character')
       newCharacter.innerHTML = ` 
     <img src = ${character.image}>
-    <h3> ${character.name}></h3>
+    <h3> ${character.name}</h3>
 
 <span> ${character.name}></span>
     `

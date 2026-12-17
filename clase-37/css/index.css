@@ -1,0 +1,33 @@
+*{
+    box-sizing: 0;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+body{
+    padding: 1rem;
+}
+
+img{
+    width: 100%;
+    max-width: 100%;
+}
+
+ul{
+    list-style: none;
+}
+
+#gallery-grid{
+    padding: 3rem 0 0 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+
+
+.gallery-grid{
+    border-radius: 5px;
+}
